@@ -10,7 +10,7 @@ from playwright.sync_api import sync_playwright
 # ==========================================
 # CONFIGURAÇÕES INICIAIS
 # ==========================================
-TELEGRAM_TOKEN = "9071293700:AAFjDalDZmVqLT_COLE_O_RESTANTE_DO_TOKEN_AQUI"
+TELEGRAM_TOKEN = "9071293700:AAFjDalDZmVqLTIIexX7mQhwZw-GydVXX7k"
 TELEGRAM_CHAT_ID = "1825521391"
 
 BUSCAS_INICIAIS = [
